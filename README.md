@@ -1,3 +1,5 @@
+> **Fork note (wmyasw):** macOS-first fork of [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall). See [FORK.md](FORK.md).
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/freefall-logo-dark.png">
